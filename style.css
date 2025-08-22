@@ -1,0 +1,60 @@
+.text{
+    background-color: blue;
+    color: red;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    height: 100px;
+    width: 200px;
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+.text1 {
+    background-color: rgb(32, 138, 11);
+    color: rgb(172, 88, 140);
+    font-size: 14px;
+    height:50px;
+    width: 150px;
+    text-align: left;
+    text-transform: uppercase;
+    box-shadow: 2px 2px 5px rgb(83, 10, 143);
+    border: 6px solid black;
+    transform: rotate(360deg);
+    text-indent: 20px;
+}
+.text2 {
+    background-color: green;
+    color: white;
+    font-size: 18px;
+    height: 80px;
+    width: 250px;
+    text-align: center;
+    text-transform: lowercase;
+    text-decoration: underline;
+    border: 10px;
+    text-shadow: 5px 5px 10px black;
+    transform :  rotate(180deg);
+}
+.text3 {
+    background-color: yellow;
+    color: purple;
+    font-size: 20px;
+    height: 120px;
+    width: 300px;
+    text-align: center;
+    text-transform: none;
+    text-decoration: line-through;
+    border-radius: 15px;
+}
+.text4 {
+    background-color: rgb(60, 19, 136);
+    color: navy;
+    font-size: 22px;
+    height: 150px;
+    width: 350px;
+    text-align: justify;
+    text-transform: capitalize;
+    text-decoration: none;
+    border: 2px solid darkblue;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
